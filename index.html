@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Buku Kenangan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito+Sans:wght@400;700&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="album.css">
+</head>
+<body class="meja">
+  <header class="atas">
+    <nav id="pembatas" class="pembatas" aria-label="Bab buku"></nav>
+  </header>
+
+  <main class="panggung">
+    <button id="mundur" class="panah" aria-label="Halaman sebelumnya">&#8249;</button>
+    <div id="buku" class="buku" aria-live="polite"></div>
+    <button id="maju" class="panah" aria-label="Halaman berikutnya">&#8250;</button>
+  </main>
+
+  <p id="nomor" class="nomor"></p>
+
+  <dialog id="detail" class="detail">
+    <button class="tutup" aria-label="Tutup">&times;</button>
+    <div id="detail-isi"></div>
+  </dialog>
+
+  <dialog id="kirim" class="detail kirim-dlg" aria-label="Tulis pesan dan kesan">
+    <button class="tutup" aria-label="Tutup">&times;</button>
+    <div id="kirim-isi"></div>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="utils.js"></script>
+  <script src="demo-data.js"></script>
+  <script src="api.js"></script>
+  <script src="album.js"></script>
+</body>
+</html>

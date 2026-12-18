@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin — Buku Kenangan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito+Sans:wght@400;700&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin">
+  <section id="layar-login" class="login">
+    <form id="form-login" class="kartu-login">
+      <div class="kepala-login"><h1>Buku Kenangan</h1><p>Dasbor admin</p></div>
+      <p id="info-demo" class="info" hidden>Mode demo aktif. Password: <b>admin123</b></p>
+      <div class="isian">
+        <label for="password">Password</label>
+        <input type="password" id="password" required autocomplete="current-password">
+      </div>
+      <button class="tombol utama">Masuk</button>
+      <a class="kembali" href="index.html">Kembali ke album</a>
+    </form>
+  </section>
+
+  <div id="layar-admin" class="rangka" hidden>
+    <aside class="samping">
+      <div class="merek">Buku Kenangan<small>Dasbor admin</small></div>
+      <nav id="tab" class="tab" aria-label="Menu admin"></nav>
+      <div class="kaki">
+        <a class="menu" href="index.html" data-ikon="lihat">Lihat album</a>
+        <button id="cadangkan" class="menu" data-ikon="unduh">Cadangan</button>
+        <button id="keluar" class="menu" data-ikon="keluar">Keluar</button>
+      </div>
+    </aside>
+    <div class="utama-admin">
+      <header class="judul-bagian">
+        <div><h1 id="judul"></h1><p id="keterangan"></p></div>
+        <div id="aksi-atas"></div>
+      </header>
+      <main id="konten"></main>
+    </div>
+  </div>
+
+  <dialog id="editor" class="editor">
+    <form id="form-editor" novalidate></form>
+  </dialog>
+  <dialog id="tanya" class="tanya">
+    <form method="dialog">
+      <h2>Hapus data?</h2>
+      <p id="tanya-teks"></p>
+      <div class="aksi"><button class="tombol" value="batal">Batal</button><button class="tombol bahaya" value="ya">Ya, hapus</button></div>
+    </form>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="config.js"></script>
+  <script src="utils.js"></script>
+  <script src="demo-data.js"></script>
+  <script src="api.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
